@@ -46,7 +46,7 @@ Technology| Usage
 
 1️⃣ Clone the repository
 
-git clone https://github.com/your-username/EduMetrics-Pro.git
+git clone https://github.com/pranayturakane743-ux/Student-Result-Analysis
 
 2️⃣ Open the project folder
 
